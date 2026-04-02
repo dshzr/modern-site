@@ -78,12 +78,12 @@
         return;
       }
 
-      var subject = encodeURIComponent("Contato via site — " + nome);
+      var subject = encodeURIComponent("Áurea Mobiliário — contato de " + nome);
       var body = encodeURIComponent(
         "Nome: " + nome + "\nE-mail: " + email + "\n\n" + mensagem
       );
       var mailto =
-        "mailto:ola@veridian.studio?subject=" + subject + "&body=" + body;
+        "mailto:contato@aureamobiliario.com.br?subject=" + subject + "&body=" + body;
 
       statusEl.innerHTML =
         "Obrigado! Em produção, ligue este formulário ao seu backend. " +
