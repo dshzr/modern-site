@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Substitua pela URL final do site
+Sitemap: https://example.com/sitemap.xml
